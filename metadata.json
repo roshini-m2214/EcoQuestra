@@ -1,0 +1,6 @@
+{
+  "name": "EcoQuestra",
+  "description": "Chennai civic pollution reporting and cleanup coordination platform connecting citizens and municipal authority teams.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
